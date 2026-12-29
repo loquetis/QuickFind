@@ -1,0 +1,55 @@
+name: Feature request
+description: Suggest an improvement for QuickFind
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for suggesting an improvement to QuickFind.
+  - type: input
+    id: version
+    attributes:
+      label: QuickFind version
+      description: The version you are using, if this relates to current behavior.
+      placeholder: "1.0.1"
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Running from source on another OS
+        - Not applicable
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or hard to do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should QuickFind behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, example searches, or other details.
+    validations:
+      required: false

@@ -14,3 +14,7 @@ Finds files and folders on your PC by name, instantly as you type. Indexes every
 - **Tests:** `python tests/test_engine.py` (index, diff, search, filters, settings, events, throttle, edge cases), `tests/test_server.py` (endpoints, security rules, launcher smoke test), `tests/uitest.py` (headless Chrome UI), `tests/test_should_exit.py`, and on Windows `tests/test_windows.py` (attributes, junctions, long paths, the real change watcher).
 - **Not code-signed.** SmartScreen may warn.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
