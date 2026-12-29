@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a problem with QuickFind
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not use this form for security vulnerabilities; see the [security policy](https://github.com/loquetis/QuickFind/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: QuickFind version
+      description: Shown in the app title or in the release you downloaded (for example 1.0.1).
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Running from source on another OS
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: Windows edition and build if you know it (for example Windows 11 24H2).
+      placeholder: Windows 11 24H2
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, including the search query, filters, or settings involved?
+      placeholder: |
+        1. Start QuickFind
+        2. Type ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant lines from `%APPDATA%\QuickFind\quickfind.log` (or your `QUICKFIND_DATA` folder) and attach screenshots if they help.
+      render: shell
+    validations:
+      required: false
